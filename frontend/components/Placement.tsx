@@ -25,7 +25,7 @@ export default function Placement() {
 
           <div>
             <h3 className="text-4xl font-bold">
-              150+
+              50+
             </h3>
             <p>Recruiters</p>
           </div>
