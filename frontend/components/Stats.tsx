@@ -1,8 +1,8 @@
 export default function Stats() {
   const stats = [
-    { title: "Students", value: "5000+" },
-    { title: "Faculty", value: "250+" },
-    { title: "Courses", value: "20+" },
+    { title: "Students", value: "400+" },
+    { title: "Faculty", value: "15+" },
+    { title: "Courses", value: "4" },
     { title: "Placement", value: "95%" },
   ];
 
