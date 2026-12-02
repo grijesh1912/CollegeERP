@@ -65,6 +65,30 @@ export default function ContactPage() {
                 >
                   Send Message
                 </button>
+                
+{/* College Location Map */}
+
+<div className="mt-8">
+
+  <h3 className="text-2xl font-semibold text-red-900 mb-4">
+    College Location
+  </h3>
+
+  <div className="w-full h-[280px] rounded-xl overflow-hidden shadow-md border">
+    <iframe
+      src="https://maps.google.com/maps?q=Smt.%20S.%20R.%20Patel%20Engineering%20College%2C%20Dabhi%2C%20Unjha%2C%20Gujarat&t=&z=15&ie=UTF8&iwloc=&output=embed"
+      width="100%"
+      height="100%"
+      style={{ border: 0 }}
+      loading="lazy"
+      allowFullScreen
+      referrerPolicy="no-referrer-when-downgrade"
+      title="Smt. S. R. Patel Engineering College Location"
+    />
+  </div>
+
+</div>
+
               </form>
             </div>
           </div>
