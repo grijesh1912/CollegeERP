@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Suspense, useState, useEffect } from "react";
@@ -9,13 +10,13 @@ function AboutContent() {
 
   const [activeTab, setActiveTab] = useState("trust");
 
-useEffect(() => {
-  const tab = searchParams.get("tab");
+  useEffect(() => {
+    const tab = searchParams.get("tab");
 
-  if (tab) {
-    setActiveTab(tab);
-  }
-}, [searchParams]);
+    if (tab) {
+      setActiveTab(tab);
+    }
+  }, [searchParams]);
 
   const content = {
     trust: {
@@ -80,6 +81,22 @@ She was awarded with best teacher award. She has visited different countries suc
     },
   };
 
+  // Paragraph rendering with reduced spacing
+  const renderParagraphs = (text: string) => {
+    return text
+      .trim()
+      .split(/\n\s*\n/)
+      .filter((paragraph) => paragraph.trim())
+      .map((paragraph, index) => (
+        <p
+          key={index}
+          className="mb-2 text-[15px] leading-6 text-justify text-gray-700"
+        >
+          {paragraph.trim()}
+        </p>
+      ));
+  };
+
   return (
     <>
       {/* Hero Section */}
@@ -99,9 +116,8 @@ She was awarded with best teacher award. She has visited different countries suc
 
       {/* Content Section */}
 
-      <div className="w-full py-12 px-0">
-
-        <div className="w-full">
+      <div className="w-full py-10 px-4 md:px-8">
+        <div className="max-w-7xl mx-auto w-full">
 
           {/* Left Menu */}
 
@@ -162,71 +178,70 @@ She was awarded with best teacher award. She has visited different countries suc
 
           </div> */}
 
-          
-          <div className="bg-white rounded-xl shadow-lg p-8">
+          <div className="bg-white rounded-xl shadow-lg px-5 py-6 md:px-10 md:py-8 w-full">
 
-  {activeTab === "college" ? (
+            {activeTab === "college" ? (
 
-  <div className="max-w-6xl mx-auto">
+              <div className="max-w-6xl mx-auto w-full">
 
-    <h2 className="text-4xl font-bold text-center text-blue-950 mb-12">
-      We Have A Friendly & Familiar Campus For You
-    </h2>
+                <h2 className="text-4xl font-bold text-center text-blue-950 mb-8">
+                  We Have A Friendly & Familiar Campus For You
+                </h2>
 
-    <div className="text-gray-700 text-justify leading-8 space-y-6">
+                <div className="text-gray-700 text-justify leading-6 space-y-2">
 
-      <p>
-        The institute Smt. S. R. Patel Engineering College was established
-        in the year 2009 at Dabhi village. The lush green campus is spread
-        over 12 acres area. The beautiful landscaping gardens and peaceful
-        environment provide a true feeling of closeness to nature.
-      </p>
+                  <p>
+                    The institute Smt. S. R. Patel Engineering College was established
+                    in the year 2009 at Dabhi village. The lush green campus is spread
+                    over 12 acres area. The beautiful landscaping gardens and peaceful
+                    environment provide a true feeling of closeness to nature.
+                  </p>
 
-      <p>
-        The institute offers undergraduate and postgraduate programs in
-        Mechanical Engineering, Computer Engineering, Electronics &
-        Communication Engineering and Civil Engineering. The institute is
-        approved by AICTE and affiliated to GTU.
-      </p>
+                  <p>
+                    The institute offers undergraduate and postgraduate programs in
+                    Mechanical Engineering, Computer Engineering, Electronics &
+                    Communication Engineering and Civil Engineering. The institute is
+                    approved by AICTE and affiliated to GTU.
+                  </p>
 
-      <p>
-        The institute has adequate infrastructure viz. spacious classrooms,
-        laboratories and library with more than 8000 books and journals.
-      </p>
+                  <p>
+                    The institute has adequate infrastructure viz. spacious classrooms,
+                    laboratories and library with more than 8000 books and journals.
+                  </p>
 
-    </div>
+                </div>
 
-    <div className="grid md:grid-cols-2 gap-6 mt-12 max-w-4xl mx-auto">
+                <div className="grid md:grid-cols-2 gap-6 mt-10 max-w-4xl mx-auto">
 
-      <div className="bg-blue-100 p-8 rounded-xl shadow hover:shadow-lg transition">
-        <h3 className="font-semibold">
-          Electronics & Communication
-        </h3>
-        <p>30 Seats</p>
-      </div>
+                  <div className="bg-blue-100 p-8 rounded-xl shadow hover:shadow-lg transition">
+                    <h3 className="font-semibold">
+                      Electronics & Communication
+                    </h3>
+                    <p>30 Seats</p>
+                  </div>
 
-      <div className="bg-blue-100 p-8 rounded-xl shadow hover:shadow-lg transition">
-        <h3 className="font-semibold">
-          Computer Engineering
-        </h3>
-        <p>30 Seats</p>
-      </div>
+                  <div className="bg-blue-100 p-8 rounded-xl shadow hover:shadow-lg transition">
+                    <h3 className="font-semibold">
+                      Computer Engineering
+                    </h3>
+                    <p>30 Seats</p>
+                  </div>
 
-      <div className="bg-blue-100 p-8 rounded-xl shadow hover:shadow-lg transition">
-        <h3 className="font-semibold">
-          Civil Engineering
-        </h3>
-        <p>30 Seats</p>
-      </div>
+                  <div className="bg-blue-100 p-8 rounded-xl shadow hover:shadow-lg transition">
+                    <h3 className="font-semibold">
+                      Civil Engineering
+                    </h3>
+                    <p>30 Seats</p>
+                  </div>
 
-      <div className="bg-blue-100 p-8 rounded-xl shadow hover:shadow-lg transition">
-        <h3 className="font-semibold">
-          Mechanical Engineering
-        </h3>
-        <p>30 Seats</p>
-      </div>
+                  <div className="bg-blue-100 p-8 rounded-xl shadow hover:shadow-lg transition">
+                    <h3 className="font-semibold">
+                      Mechanical Engineering
+                    </h3>
+                    <p>30 Seats</p>
+                  </div>
 
-      {/* <div className="bg-gray-100 p-6 rounded-lg shadow">
+                  {/* <div className="bg-gray-100 p-6 rounded-lg shadow">
         <h3 className="font-semibold">
           ME Thermal Engineering
         </h3>
@@ -240,203 +255,221 @@ She was awarded with best teacher award. She has visited different countries suc
         <p>24 Seats</p>
       </div> */}
 
-    </div>
+                </div>
 
-  </div>
+              </div>
 
-// ) : activeTab !== "governance" ? (
+            // ) : activeTab !== "governance" ? (
 
-//   <>
-//     <h2 className="text-3xl font-bold text-blue-950 border-b pb-4 mb-8">
-//       {content[activeTab as keyof typeof content].title}
-//     </h2>
+            //   <>
+            //     <h2 className="text-3xl font-bold text-blue-950 border-b pb-4 mb-8">
+            //       {content[activeTab as keyof typeof content].title}
+            //     </h2>
 
-//     <div className="text-[16px] leading-9 text-justify text-gray-700 whitespace-pre-line">
-//       {content[activeTab as keyof typeof content].text}
-//     </div>
-//   </>
+            //     <div className="text-[16px] leading-9 text-justify text-gray-700 whitespace-pre-line">
+            //       {content[activeTab as keyof typeof content].text}
+            //     </div>
+            //   </>
 
-//   ) : (
-) : activeTab !== "governance" ? (
+            //   ) : (
 
-  <>
-    {activeTab === "chairman" ? (
+            ) : activeTab !== "governance" ? (
 
-      /* ================= CHAIRMAN ================= */
-      <div className="flex flex-col md:flex-row gap-10 items-start">
+              <>
 
-        {/* LEFT - TEXT */}
-        <div className="w-full md:w-4/5">
+                {activeTab === "chairman" ? (
 
-          <h2 className="text-3xl font-bold text-blue-950 border-b pb-4 mb-8">
-            {content[activeTab as keyof typeof content].title}
-          </h2>
+                  /* ================= CHAIRMAN ================= */
 
-          <div className="text-[16px] leading-7 text-justify text-gray-700 whitespace-pre-line">
-            {content[activeTab as keyof typeof content].text}
+                  <div className="max-w-6xl mx-auto w-full flex flex-col md:flex-row gap-8 items-start">
+
+                    {/* LEFT - TEXT */}
+
+                    <div className="w-full md:w-4/5">
+
+                      <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5">
+                        {content[activeTab as keyof typeof content].title}
+                      </h2>
+
+                      {renderParagraphs(
+                        content[activeTab as keyof typeof content].text
+                      )}
+
+                    </div>
+
+                    {/* RIGHT - PHOTO */}
+
+                    <div className="w-full md:w-1/5 flex flex-col items-center">
+
+                      <Image
+                        src="/images/chairman.jpg"
+                        alt="Shri Rameshbhai Patel"
+                        width={180}
+                        height={220}
+                        className="w-[150px] h-[180px] object-cover"
+                      />
+
+                      <p className="text-gray-700 text-center mt-4">
+                        Shri Rameshbhai Patel
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                ) : activeTab === "principal" ? (
+
+                  /* ================= PRINCIPAL ================= */
+
+                  <div className="max-w-6xl mx-auto w-full flex flex-col md:flex-row gap-8 items-start">
+
+                    {/* LEFT - TEXT */}
+
+                    <div className="w-full md:w-4/5">
+
+                      <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5">
+                        {content[activeTab as keyof typeof content].title}
+                      </h2>
+
+                      {renderParagraphs(
+                        content[activeTab as keyof typeof content].text
+                      )}
+
+                    </div>
+
+                    {/* RIGHT - PHOTO */}
+
+                    <div className="w-full md:w-1/5 flex flex-col items-center">
+
+                      <Image
+                        src="/images/principal.jpg"
+                        alt="Dr. Ami H. Shah"
+                        width={180}
+                        height={220}
+                        className="w-[150px] h-[180px] object-cover"
+                      />
+
+                      <p className="text-gray-700 text-center mt-4">
+                        Dr. Ami H. Shah
+                      </p>
+
+                    </div>
+
+                  </div>
+
+                ) : (
+
+                  /* ================= OTHER TABS ================= */
+
+                  <div className="w-full max-w-5xl mx-auto px-4 md:px-8">
+
+                    <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5 text-center">
+                      {content[activeTab as keyof typeof content].title}
+                    </h2>
+
+                    <div className="max-w-5xl mx-auto">
+                      {renderParagraphs(
+                        content[activeTab as keyof typeof content].text
+                      )}
+                    </div>
+
+                  </div>
+
+                )}
+
+              </>
+
+            ) : (
+
+              <>
+                <div className="max-w-6xl mx-auto w-full">
+
+                  <h2 className="text-5xl font-bold text-center text-blue-950 mb-10">
+                    Board of Governance
+                  </h2>
+
+                  <div className="text-center mb-12">
+                    <h3 className="text-3xl font-semibold">
+                      Shri Rameshbhai H. Patel
+                    </h3>
+                    <p className="text-xl mt-2">
+                      Chairman
+                    </p>
+                  </div>
+
+                  <div className="grid md:grid-cols-2 gap-10 text-center mb-12">
+
+                    <div>
+                      <h3 className="text-2xl font-medium">
+                        Shri Chiragkumar R. Patel
+                      </h3>
+                      <p>Vice Chairman</p>
+                    </div>
+
+                    <div>
+                      <h3 className="text-2xl font-medium">
+                        Shri Kalpeshkumar R. Patel
+                      </h3>
+                      <p>Executive Director</p>
+                    </div>
+
+                  </div>
+
+                  <h3 className="text-3xl font-bold text-center mb-10">
+                    Member
+                  </h3>
+
+                  <div className="grid md:grid-cols-2 gap-y-10 gap-x-20 text-center">
+
+                    <div>
+                      <h4 className="text-xl font-medium">Prof. M. N. Patel</h4>
+                      <p>V.C., Gujarat University</p>
+                    </div>
+
+                    <div>
+                      <h4 className="text-xl font-medium">Shri Nayanbhai Parikh</h4>
+                      <p>Chairman, Multimedia Consul Pvt. Ltd.</p>
+                    </div>
+
+                    <div>
+                      <h4 className="text-xl font-medium">Dr. K. C. Thakar</h4>
+                      <p>Chairman, KCT Consultancy Services</p>
+                    </div>
+
+                    <div>
+                      <h4 className="text-xl font-medium">Shri M. M. Salvi</h4>
+                      <p>Chartered Accountant</p>
+                    </div>
+
+                    <div>
+                      <h4 className="text-xl font-medium">Shri B. J. Patel</h4>
+                      <p>Chairman, Premier Engineering Pvt. Ltd.</p>
+                    </div>
+
+                    <div>
+                      <h4 className="text-xl font-medium">Prof. H. G. Rajput</h4>
+                      <p>Academic Adviser, SRPEC</p>
+                    </div>
+
+                    <div>
+                      <h4 className="text-xl font-medium">Dr. Ami H. Shah</h4>
+                      <p>Principal, Smt. S. R. Patel Engineering College</p>
+                    </div>
+
+                    <div>
+                      <h4 className="text-xl font-medium">Shri Janak Khandwala</h4>
+                      <p>President, Asso. of SFI Inst.</p>
+                    </div>
+
+                  </div>
+
+                </div>
+              </>
+
+            )}
+
           </div>
 
-        </div>
-
-        {/* RIGHT - PHOTO */}
-        <div className="w-full md:w-1/5 flex flex-col items-center">
-
-          <Image
-            src="/images/chairman.jpg"
-            alt="Shri Rameshbhai Patel"
-            width={180}
-            height={220}
-            className="w-[150px] h-[180px] object-cover"
-          />
-
-          <p className="text-gray-700 text-center mt-4">
-            Shri Rameshbhai Patel
-          </p>
-
-        </div>
-
-      </div>
-
-    ) : activeTab === "principal" ? (
-
-      /* ================= PRINCIPAL ================= */
-      <div className="flex flex-col md:flex-row gap-10 items-start">
-
-        {/* LEFT - TEXT */}
-        <div className="w-full md:w-4/5">
-
-          <h2 className="text-3xl font-bold text-blue-950 border-b pb-4 mb-8">
-            {content[activeTab as keyof typeof content].title}
-          </h2>
-
-          <div className="text-[16px] leading-7 text-justify text-gray-700 whitespace-pre-line">
-            {content[activeTab as keyof typeof content].text}
-          </div>
-
-        </div>
-
-        {/* RIGHT - PHOTO */}
-        <div className="w-full md:w-1/5 flex flex-col items-center">
-
-          <Image
-            src="/images/principal.jpg"
-            alt="Dr. Ami H. Shah"
-            width={180}
-            height={220}
-            className="w-[150px] h-[180px] object-cover"
-          />
-
-          <p className="text-gray-700 text-center mt-4">
-            Dr. Ami H. Shah
-          </p>
-
-        </div>
-
-      </div>
-
-    ) : (
-
-      /* ================= OTHER TABS ================= */
-      <>
-        <h2 className="text-3xl font-bold text-blue-950 border-b pb-4 mb-8">
-          {content[activeTab as keyof typeof content].title}
-        </h2>
-
-        <div className="text-[16px] leading-9 text-justify text-gray-700 whitespace-pre-line">
-          {content[activeTab as keyof typeof content].text}
-        </div>
-      </>
-
-    )}
-
-  </>
-
-  ) : (
-    <>
-      <h2 className="text-5xl font-bold text-center text-blue-950 mb-10">
-        Board of Governance
-      </h2>
-
-      <div className="text-center mb-12">
-        <h3 className="text-3xl font-semibold">
-          Shri Rameshbhai H. Patel
-        </h3>
-        <p className="text-xl mt-2">
-          Chairman
-        </p>
-      </div>
-
-      <div className="grid md:grid-cols-2 gap-10 text-center mb-12">
-
-        <div>
-          <h3 className="text-2xl font-medium">
-            Shri Chiragkumar R. Patel
-          </h3>
-          <p>Vice Chairman</p>
-        </div>
-
-        <div>
-          <h3 className="text-2xl font-medium">
-            Shri Kalpeshkumar R. Patel
-          </h3>
-          <p>Executive Director</p>
-        </div>
-
-      </div>
-
-      <h3 className="text-3xl font-bold text-center mb-10">
-        Member
-      </h3>
-
-      <div className="grid md:grid-cols-2 gap-y-10 gap-x-20 text-center">
-
-        <div>
-          <h4 className="text-xl font-medium">Prof. M. N. Patel</h4>
-          <p>V.C., Gujarat University</p>
-        </div>
-
-        <div>
-          <h4 className="text-xl font-medium">Shri Nayanbhai Parikh</h4>
-          <p>Chairman, Multimedia Consul Pvt. Ltd.</p>
-        </div>
-
-        <div>
-          <h4 className="text-xl font-medium">Dr. K. C. Thakar</h4>
-          <p>Chairman, KCT Consultancy Services</p>
-        </div>
-
-        <div>
-          <h4 className="text-xl font-medium">Shri M. M. Salvi</h4>
-          <p>Chartered Accountant</p>
-        </div>
-
-        <div>
-          <h4 className="text-xl font-medium">Shri B. J. Patel</h4>
-          <p>Chairman, Premier Engineering Pvt. Ltd.</p>
-        </div>
-
-        <div>
-          <h4 className="text-xl font-medium">Prof. H. G. Rajput</h4>
-          <p>Academic Adviser, SRPEC</p>
-        </div>
-
-        <div>
-          <h4 className="text-xl font-medium">Dr. Ami H. Shah</h4>
-          <p>Principal, Smt. S. R. Patel Engineering College</p>
-        </div>
-
-        <div>
-          <h4 className="text-xl font-medium">Shri Janak Khandwala</h4>
-          <p>President, Asso. of SFI Inst.</p>
-        </div>
-
-      </div>
-    </>
-  )}
-
-</div>
-          
-          
           {/* <div className="md:col-span-3">
 
           <div className="bg-white rounded-xl shadow-lg p-8">
@@ -454,7 +487,6 @@ She was awarded with best teacher award. She has visited different countries suc
         </div> */}
 
         </div>
-
       </div>
     </>
   );
