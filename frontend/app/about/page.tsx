@@ -361,19 +361,19 @@ She was awarded with best teacher award. She has visited different countries suc
 
                   /* ================= OTHER TABS ================= */
 
-                  <div className="w-full max-w-5xl mx-auto px-4 md:px-8">
+                <div className="max-w-6xl mx-auto w-full">
 
-                    <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5 text-center">
-                      {content[activeTab as keyof typeof content].title}
-                    </h2>
+  <h2 className="text-3xl font-bold text-blue-950 border-b pb-3 mb-5 text-center">
+    {content[activeTab as keyof typeof content].title}
+  </h2>
 
-                    <div className="max-w-5xl mx-auto">
-                      {renderParagraphs(
-                        content[activeTab as keyof typeof content].text
-                      )}
-                    </div>
+  <div className="w-full">
+    {renderParagraphs(
+      content[activeTab as keyof typeof content].text
+    )}
+  </div>
 
-                  </div>
+</div>
 
                 )}
 
