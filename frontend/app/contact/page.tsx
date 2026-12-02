@@ -65,7 +65,7 @@ export default function ContactPage() {
                 >
                   Send Message
                 </button>
-                
+                </form>                
 {/* College Location Map */}
 
 <div className="mt-8">
@@ -89,7 +89,6 @@ export default function ContactPage() {
 
 </div>
 
-              </form>
             </div>
           </div>
 
