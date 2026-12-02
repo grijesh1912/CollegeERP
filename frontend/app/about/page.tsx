@@ -367,7 +367,7 @@ She was awarded with best teacher award. She has visited different countries suc
     {content[activeTab as keyof typeof content].title}
   </h2>
 
-  <div className="w-full">
+  <div className="w-full text-gray-700 text-justify leading-6">
     {renderParagraphs(
       content[activeTab as keyof typeof content].text
     )}
