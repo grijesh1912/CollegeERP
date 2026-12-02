@@ -398,7 +398,7 @@ export const departments: Record<string, Department> = {
     labs: [
       {
         title: "Basics of Civil Engineering & Advanced Surveying",
-        image: "/labs/Surveying.jpg",
+        image: "/labs/CL1.jpg",
         description:"Elements of Civil Engineering deals with the basic fundamentals of Surveying and levelling, Classification of surveying, Plans and maps, Scales, Units of measure and basic knowledge of types of building construction & materials.",
         experiments: [
           "Demonstration for lab Equipment",
@@ -418,7 +418,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Mechanics of Solid",
-        image: "/labs/Concrete.jpg",
+        image: "/labs/CL2.jpg",
         description:"",
         experiments: [
           "Law of polygon of forces",
@@ -436,7 +436,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Concrete Technology",
-        image: "/labs/Structural.jpg",
+        image: "/labs/CL3.jpg",
         description:"",
         experiments: [
           "Fineness of Cement by Dry Sieving",
@@ -455,7 +455,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Engineering Geology",
-        image: "/labs/Environmental.jpg",
+        image: "/labs/CL4.jpg",
         description:"",
         experiments: [
           "Introduction to the Formation of rocks (Geological cycle).",
@@ -469,7 +469,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Highway Engineering",
-        image: "/labs/Environmental.jpg",
+        image: "/labs/CL5.jpg",
         description:"",
         experiments: [
           "Determination of Specific Gravity and Water Absorption",
@@ -488,7 +488,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Geotechnical Engineering",
-        image: "/labs/Environmental.jpg",
+        image: "/labs/CL6.jpg",
         description:"",
         experiments: [
           "Visual Identification and specific gravity, Sieve Analysis &Hydrometer Analysis",
@@ -507,7 +507,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Environment Engineering",
-        image: "/labs/Environmental.jpg",
+        image: "/labs/CL7.jpg",
         description:"",
         experiments: [
           "Introduction to Standards, Sampling, Collection and Preservation of Samples",
@@ -523,7 +523,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Fluid Mechanics",
-        image: "/labs/Environmental.jpg",
+        image: "/labs/CL8.jpg",
         description:"",
         experiments: [
           "Experiments on Orificemeter,Venturimeter, Pitot Tube",
@@ -536,7 +536,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Applied Fluid Mechanics",
-        image: "/labs/Environmental.jpg",
+        image: "/labs/CL9.jpg",
         description:"",
         experiments: [
           "Experiments on Orificemeter, Venturimeter, Pitot Tube",
@@ -553,7 +553,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Earhquake Engineering",
-        image: "/labs/Environmental.jpg",
+        image: "/labs/CL10.jpg",
         description:"",
         experiments: [
           "Experiment and Analysis on Shake Table",
@@ -658,7 +658,7 @@ export const departments: Record<string, Department> = {
     labs: [
       {
         title: "Elements of Mechanical Engineering",
-        image: "/labs/Manufacturing.jpg",
+        image: "/labs/ME1.jpg",
         description:"This course studies the fundamentals and models of various types of boilers, boiler mountings and accessories, power transmission elements like gears, clutches, couplings and brakes. and also includer basic knowledge about pump and compressors. This lab gives clear idea about importance and working of this elements of mechanical engineering.",
         experiments: [
           " Introduction to steam boilers",
@@ -676,7 +676,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Material Science and Metalurgy Engineering",
-        image: "/labs/Thermal.jpg",
+        image: "/labs/ME2.jpg",
         description:"Material science and Metallurgy plays a role in all manufacturing processes which convert raw materials into useful products adapted to human needs. The primary goal of the Material science and Metallurgy course is to provide undergraduates with a fundamental knowledge base associated with materials-processing, their properties, and their selection and application.",
         experiments: [
           " Study of phase diagrams for structure - property - correlation",
@@ -695,7 +695,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Fluid Mechanics",
-        image: "/labs/CAD/CAM.jpg",
+        image: "/labs/ME3.jpg",
         description:"Fluid mechanics refers to a broad engineering field that studies the fundamental behavior of fluids .The laboratory exercises outlined here are designed to assist the student in the investigation of fluid properties, application of flow measurement techniques, determination of turbomachinery characteristics, and application of conservation laws.",
         experiments: [
           "To determine the metacentric height of a ship model",
@@ -713,7 +713,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Manufacturing Processes-I & II",
-        image: "/labs/Robotics.jpg",
+        image: "/labs/ME4.jpg",
         description:"These laboratories are introduction to the use and operation of selected industry machineries, various machining operations, and basic skills on conventional machines, such as lathes, mills, shapers, grinders, and drill presses. The students also learn about various welding processes on different kind of materials along with safety recommendations in manufacturing processes to get skilled profession attitude which help them to be professional engineers.",
         experiments: [
           " Study of lathe machine and its components",
@@ -731,7 +731,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Mechanical Measurement and Metrology",
-        image: "/labs/CAD/CAM.jpg",
+        image: "/labs/ME5.jpg",
         description:"Material science and Metallurgy plays a role in all manufacturing processes which convert raw materials into useful products adapted to human needs. The primary goal of the Material science and Metallurgy course is to provide undergraduates with a fundamental knowledge base associated with materials-processing, their properties, and their selection and application.",
         experiments: [
           "To study about different terminology related to metrology",
@@ -749,7 +749,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Fluid Power Engineering",
-        image: "/labs/CAD/CAM.jpg",
+        image: "/labs/ME6.jpg",
         description:"Fluid power plays an important role in industry. Uses of fluid power include machine tools, off-road vehicles, material testing systems etc. One objective of this course is to introduce students to this exciting field through hands on exercises of connecting up fluid power circuits and observing how they operate. The second objective of the course is to provide students with hands on experience in designing and implementing control systems for real systems.",
         experiments: [
           "Explanation of Hydro Power station",
@@ -766,7 +766,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Theory of Machine",
-        image: "/labs/CAD/CAM.jpg",
+        image: "/labs/ME7.jpg",
         description:"Mechanical engineers design, analyze, and manufacture new products and technologies. Theory of machines is a design-oriented subject which addresses the kinematics and dynamics of mechanisms with applications to linkage systems, reciprocating engines, automobile parts and industrial machinery. This lab transforms their basic theory knowledge into the practical approach.",
         experiments: [
           "Overviews of theory of machine",
@@ -783,7 +783,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Refrigeration and Air Conditioning",
-        image: "/labs/CAD/CAM.jpg",
+        image: "/labs/ME8.jpg",
         description:"Refrigeration and air-conditioning is the subject which deals with the techniques to control the environments of the living and non-living subjects and thus provide them comforts to enable them to perform better and have longer lives. This course studies the fundamentals of how different refrigeration system works and their technology in real life application.",
         experiments: [
           "Demonstration of Mechanical Heat Pump cycle",
@@ -801,7 +801,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Dynamics of Machines",
-        image: "/labs/CAD/CAM.jpg",
+        image: "/labs/ME9.jpg",
         description:"The objective of the lab is to perform experiments which are related to engineering mechanics subject (Statics and Dynamics) in order to understand the behavior of different mechanical equipments which students study in theory.",
         experiments: [
           "An Overview of Dynamics of Machinery",
@@ -818,7 +818,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Heat and Mass Transfer",
-        image: "/labs/CAD/CAM.jpg",
+        image: "/labs/ME10.jpg",
         description:"This lab is to introduce the basic principles of heat and mass transfer with emphasis on their analysis and applications to practical engineering problems and also it is used for performing the Heat Transfer experiments to verify some of the theoretical learning in our class by experiments.",
         experiments: [
           "To determine thermal conductivity of metal rod",
@@ -838,7 +838,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Computer Aided Design",
-        image: "/labs/CAD/CAM.jpg",
+        image: "/labs/ME11.jpg",
         description:"Computer-aided design (CAD) is the use of computer systems to assist in the creation, modification, analysis, or optimization of a design. It is used for industrial designing and also to increase the productivity of the designer, improve the quality of design, improve communications through documentation, and to create a database for manufacturing. CAD is an important industrial art extensively used in many applications, including automotive, shipbuilding, and aerospace industries, industrial and architectural design.",
         experiments: [
           "To study about CAD system",
@@ -850,7 +850,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Internal Combustion Engines",
-        image: "/labs/CAD/CAM.jpg",
+        image: "/labs/ME12.jpg",
         description:"This course studies the fundamentals of how the design and operation of internal combustion engines affect their performance, operation, fuel requirements, and environmental impact. Topics include fluid flow, thermodynamics, combustion, heat transfer and friction phenomena, and fuel properties, with reference to engine power, efficiency, and emissions. Students examine the design features and operating characteristics of different types of internal combustion engines: spark-ignition, diesel, stratified-charge, and mixed-cycle engines. Class includes lab project in the Engine Laboratory.",
         experiments: [
           "To study about Two Stroke Internal Combustion Engines",
@@ -868,7 +868,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Automobile Engineering",
-        image: "/labs/VLSI.jpg",
+        image: "/labs/ME13.jpg",
         description:"Automobile engineering deals with designing, manufacturing new products, repairing, and servicing vehicles. It is indeed a sub-branch of mechanical engineering.It involves studying motor systems, design, technology and many more.",
         experiments: [
           "General study about an automobile its component, different system and functions",
@@ -885,7 +885,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Computer Integrated Manufacturing",
-        image: "/labs/VLSI.jpg",
+        image: "/labs/ME14.jpg",
         description:"The manufacturing companies today have faced intensive market competition, so that the higher quality and quantity are the basic demands of customers. To fulfill this demand we have well infrastructured laboratory for the training of computer integrated manufacturing .",
         experiments: [
           "Introduction of CIM and its importance in manufacturing environment",
@@ -907,7 +907,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "CFD Laboratory",
-        image: "/labs/VLSI.jpg",
+        image: "/labs/ME15.jpg",
         description:"Computational fluid dynamics or CFD is one of the most important branches of supportive engineering that is very useful with mechanical engineering. In essence, computational fluid dynamics is analysis of fluid and solid body interactions including mass and heat transfer that takes place in the system.The analysis is done using computational techniques using the aid of computer programming as well as computational engineering softwares. We are providing training of Ansys software to our students by our well experienced faculties.",
         experiments: [
           "Exercise On Pinfin Analysis",
@@ -920,7 +920,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Drawing Laboratory",
-        image: "/labs/VLSI.jpg",
+        image: "/labs/ME16.jpg",
         description:"These laboratories are introduction to the use and representing various conics and curves. Perform dimensioning to a given drawing. Construction of Plain and Diagonal scales. Orthographic projections of Lines, Planes, and Solids. Construction of Isometric Scale, Isometric Projections and Views. Sectioning of various Solids and their representation. Understand Development of surfaces and their representation. Conversion of Pictorial views to Orthographic Projections.",
         experiments: [
           "Exercise On Pinfin Analysis",
