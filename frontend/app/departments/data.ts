@@ -81,7 +81,7 @@ export const departments: Record<string, Department> = {
     labs: [
       {
         title: "Computer Programming & Utilization",
-        image: "/labs/programming.jpg",
+        image: "/labs/CE1.jpg",
         description:
         "Computer Programming & Utilization deals with the basic fundamentals of C Lainguage.We Perform the C basic Program to develop the coding skills.",
         experiments: [
@@ -98,7 +98,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Operating System",
-        image: "/labs/database.jpg",
+        image: "/labs/CE2.jpg",
         description:"An operating system (OS) is the software component of a computer system that is responsible for the management and coordination of activities and the sharing of the resources of the computer. We Perform the Practical related to scheduling Algo and Shell script Programming.\nTo understand the basic concepts of computer network and firm foundation for understanding how data communication occurring using computer network. It is based around the OSI Reference Model which deals with the major issues and related protocol studies in the various layers (Physical, Data Link, Network, Transport, Session, Presentation and Application) of the model. This course provides the student with fundamental knowledge of the various aspects of computer networking and enables students to appreciate recent developments in the area. The course will be driven from the engineering perspective.",
         experiments: [
           "Basic commands of UNIX.",
@@ -117,7 +117,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "Computer Network",
-        image: "/labs/ai.jpg",
+        image: "/labs/CE3.jpg",
         description:"To understand the basic concepts of computer network and firm foundation for understanding how data communication occurring using computer network. It is based around the OSI Reference Model which deals with the major issues and related protocol studies in the various layers (Physical, Data Link, Network, Transport, Session, Presentation and Application) of the model. This course provides the student with fundamental knowledge of the various aspects of computer networking and enables students to appreciate recent developments in the area. The course will be driven from the engineering perspective.",
         experiments: [
           "TCP Client Server Programming",
@@ -133,7 +133,7 @@ export const departments: Record<string, Department> = {
 
       {
         title: "System Programming",
-        image: "/labs/network.jpg",
+        image: "/labs/CE4.jpg",
         description:"System Progamming is the activity of computer programming system software. We Perform the Practical using the LEX AND YACC Parser.\nTo understand the basic concepts of computer network and firm foundation for understanding how data communication occurring using computer network. It is based around the OSI Reference Model which deals with the major issues and related protocol studies in the various layers (Physical, Data Link, Network, Transport, Session, Presentation and Application) of the model. This course provides the student with fundamental knowledge of the various aspects of computer networking and enables students to appreciate recent developments in the area. The course will be driven from the engineering perspective.",
         experiments: [
           "Introduction to LEX.",
@@ -152,7 +152,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Software Engineering",
-        image: "/labs/programming.jpg",
+        image: "/labs/CE5.jpg",
         description:"Software engineeringi the study and an application of engineering to the design development, and maintenance of software. we Develope the Various Diagram Like Use Case Diagram , Sequence Diagram, Data Flow Diagram, Class Diagram related to Different Projects.\nTo understand the basic concepts of computer network and firm foundation for understanding how data communication occurring using computer network. It is based around the OSI Reference Model which deals with the major issues and related protocol studies in the various layers (Physical, Data Link, Network, Transport, Session, Presentation and Application) of the model. This course provides the student with fundamental knowledge of the various aspects of computer networking and enables students to appreciate recent developments in the area. The course will be driven from the engineering perspective.",
         experiments: [
           "Introduction Of System and specify Hardware And Software Requirement",
@@ -171,7 +171,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Web Technology",
-        image: "/labs/programming.jpg",
+        image: "/labs/CE6.jpg",
         description:"Web Application Devlopment deals with the Development of the Website. We Perform the Practical related to HTML ,CSS ,Java Script and PHP.",
         experiments: [
           "Describe the concepts of WWW including browser and HTTP protocol.",
@@ -185,7 +185,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Design and Analysis of Algorithm",
-        image: "/labs/programming.jpg",
+        image: "/labs/CE7.jpg",
         description:"Techniques for the design and analysis of efficient algorithms, emphasizing methods useful in practice. Practicals include sorting; search trees, heaps, and hashing; divide-and-conquer; dynamic programming; greedy algorithms; amortized analysis; graph algorithms; and shortest paths.",
         experiments: [
           "Implementation and Time analysis of Bubble Sort",
@@ -203,7 +203,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Database Management System",
-        image: "/labs/programming.jpg",
+        image: "/labs/CE8.jpg",
         description:"Information Security refers to the processes and methodologies which are designed and implemented to protect print, electronic, or any other form of confidential, private and sensitive information or data from unauthorized access, use, misuse, disclosure, destruction, modification, or disruption. We Perform the Practiclas of Various Encryption and Decryption Algorithm like Ceaser Cipher,Play Fair cipher, Data Encryption Standard, RSA Algorithm.",
         experiments: [
           "To study DDL create and DML insert commands.",
@@ -220,7 +220,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Advance Java",
-        image: "/labs/programming.jpg",
+        image: "/labs/CE9.jpg",
         description:"Distributed System is a software in which components located on networked computers communicate and coordinate their actions by passing messages. We Perform the various Practical for Remote Method Invocation, Remote Procedure Call and Message Passing Interface.",
         experiments: [
           "Write a JDBC program to display data of table.",
@@ -239,7 +239,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Basic Electronics",
-        image: "/labs/programming.jpg",
+        image: "/labs/CE10.jpg",
         description:"",
         experiments: [
           "To observe sine,square and rectangular waveform on CRO",
@@ -256,7 +256,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Elements of Electrical Engineering",
-        image: "/labs/programming.jpg",
+        image: "/labs/CE11.jpg",
         description:"In computers, parallel processing is the processing of program instructions by dividing them among multiple processors with the objective of running a program in less time. In the earliest computers, only one program ran at a time.",
         experiments: [
           "Symbol and Colour Coding",
@@ -275,7 +275,7 @@ export const departments: Record<string, Department> = {
       },
       {
         title: "Compiler Design",
-        image: "/labs/programming.jpg",
+        image: "/labs/CE12.jpg",
         description:"",
         experiments: [
           "Introduction to LEX",
