@@ -218,20 +218,19 @@ export default function DepartmentPage({ department }: Props) {
                 </h2>
 
 
-                <Image
-                  src={selectedLab.image}
-                  alt={selectedLab.title}
-                  width={900}
-                  height={450}
-                  className="
-                    rounded-xl
-                    mb-8
-                    w-full
-                    h-[300px]
-                    md:h-[420px]
-                    object-cover
-                  "
-                />
+               
+<div className="relative w-full h-[300px] md:h-[420px] mb-8 rounded-xl overflow-hidden bg-white">
+
+  <Image
+    src={selectedLab.image}
+    alt={selectedLab.title}
+    fill
+    sizes="(max-width: 768px) 100vw, 900px"
+    className="object-contain"
+  />
+
+</div>
+
 
 
                 <h3 className="text-2xl font-semibold mb-4">
