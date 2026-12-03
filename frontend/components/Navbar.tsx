@@ -213,7 +213,7 @@ export default function Navbar() {
   {/* Invisible bridge */}
   <div className="absolute left-0 top-full h-3 w-full"></div>
 
-  <div
+        {/* <div
     className="
       absolute
       left-0
@@ -260,7 +260,7 @@ export default function Navbar() {
     </Link>
 
     {/* REVIEW */}
-    <div className="relative group/review">
+    {/*<div className="relative group/review">
 
       <div className="flex justify-between items-center px-3 py-2 text-sm text-white hover:bg-blue-800 cursor-pointer border-t border-blue-800">
         REVIEW
@@ -268,7 +268,7 @@ export default function Navbar() {
       </div>
 
       {/* Submenu bridge */}
-      <div className="absolute left-full top-0 w-3 h-full"></div>
+      {/*<div className="absolute left-full top-0 w-3 h-full"></div>
 
       <div
         className="
