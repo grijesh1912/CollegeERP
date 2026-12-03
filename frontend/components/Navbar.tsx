@@ -211,9 +211,9 @@ export default function Navbar() {
   </button>
 
   {/* Invisible bridge */}
-  <div className="absolute left-0 top-full h-3 w-full"></div>
+  {/* <div className="absolute left-0 top-full h-3 w-full"></div>
 
-        {/* <div
+         <div
     className="
       absolute
       left-0
