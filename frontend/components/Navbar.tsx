@@ -144,7 +144,13 @@ export default function Navbar() {
 
         {/* Desktop Menu */}
         <div className="hidden lg:flex items-center gap-6 text-[14px] font-medium">
-
+{/* HOME */}
+<Link
+  href="/"
+  className="px-4 py-2 text-sm font-semibold text-gray-800 hover:text-red-700 transition-colors"
+>
+  HOME
+</Link>
           {/* ABOUT US */}
           <div className="relative group">
 
@@ -942,6 +948,13 @@ export default function Navbar() {
         <div className="lg:hidden bg-white border-t border-slate-200">
 
           <div className="flex flex-col p-4 text-sm">
+            <Link
+  href="/"
+  onClick={() => setOpen(false)}
+  className="py-2"
+>
+  HOME
+</Link>
 
             <Link href="/about" className="py-2 font-semibold">
               ABOUT US
