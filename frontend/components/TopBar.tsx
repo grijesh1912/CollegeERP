@@ -117,7 +117,7 @@ export default function TopBar() {
         </div> */}
           <div className="text-right text-sm">
           <p className="flex justify-end items-center gap-6">
-            <span>📧 info.srpec@gmail.com</span>
+            <span>📧 info.srpec@gmail.com </span>
             <span>📞 +91 9825048617</span>
           </p>
         </div>
