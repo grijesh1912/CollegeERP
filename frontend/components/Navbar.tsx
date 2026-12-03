@@ -203,8 +203,8 @@ export default function Navbar() {
 
       </div>
 
-          {/* {/* COLLEGE INFO */}
-<div className="relative group">
+           {/* COLLEGE INFO */}
+{/* <div className="relative group">
 
   <button className="font-semibold text-slate-800 py-6 uppercase hover:text-blue-600 transition">
     COLLEGE INFO
