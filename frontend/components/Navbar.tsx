@@ -147,7 +147,7 @@ export default function Navbar() {
 {/* HOME */}
 <Link
   href="/"
-  className="px-4 py-2 text-sm font-semibold text-gray-800 hover:text-red-700 transition-colors"
+  className="font-semibold text-slate-800 py-6 uppercase hover:text-blue-600 transition"
 >
   HOME
 </Link>
