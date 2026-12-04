@@ -56,7 +56,7 @@ export default function Stats() {
     },
     {
       title: "Placement",
-      value: "95%",
+      value: "75%",
       icon: TrendingUp,
       color: "bg-[#194f43]",
       iconColor: "text-[#194f43]",
